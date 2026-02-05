@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ybml-demos"
+version = "0.1.0"
+description = "Demos for ybml."
+requires-python = ">=3.11"
+license = "MIT"
+
+dependencies = [
+    "ybml",
+    "hydra-core",
+    "matplotlib>=3.0.0",
+    "mlflow>=3.0.0",
+    "omegaconf>=2.0.0",
+    "optuna>=4.0.0",
+    "pillow>=10.0.0",
+    "scikit-learn>=1.0.0",
+    "tqdm>=4.0.0",
+    "tyro>=0.9.0",
+    "zclip",
+]
+
+[tool.uv.sources]
+ybml = { git = "https://github.com/yberreby/ybml.git" }
+hydra-core = { git = "https://github.com/facebookresearch/hydra.git" }
+
+[tool.hatch.build.targets.wheel]
+packages = ["ytch_two_moons"]
+
+[tool.basedpyright]
+reportMissingTypeStubs = "none"

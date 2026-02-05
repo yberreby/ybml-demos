@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+dist/
+build/
+mlruns/
+outputs/
+*.mp4
+*.png
+.DS_Store
